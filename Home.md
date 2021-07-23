@@ -18,4 +18,4 @@
 
 [Important Mods](https://github.com/LunaPixelStudios/Stay-True/wiki/Important-Mods)
 
-[Mods List](https://github.com/LunaPixelStudios/Better-Minecraft-FORGE/wiki/Mods-List)
+[Mods List](https://github.com/LunaPixelStudios/Stay-True/wiki/Mods-List)

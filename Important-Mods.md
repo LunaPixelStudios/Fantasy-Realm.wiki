@@ -37,3 +37,5 @@
 **[Upgraded Netherite](https://www.curseforge.com/minecraft/mc-mods/upgraded-netherite) -** Adds one of the best gear in the game
 
 **[Vein Mining](https://www.curseforge.com/minecraft/mc-mods/vein-mining) -** Adds a Vein Mining Enchantment
+
+**[YUNG's Better Strongholds](https://www.curseforge.com/minecraft/mc-mods/yungs-better-strongholds) -** A complete redesign of Minecraft strongholds

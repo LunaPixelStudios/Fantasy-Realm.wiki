@@ -18,6 +18,8 @@
 
 **[Dynamic View](https://www.curseforge.com/minecraft/mc-mods/dynamic-view) -** Limits Chunk Render Distance to 10 for Better Performance
 
+[Incendium ~ Nether Expansion](https://www.planetminecraft.com/data-pack/incendium-nether-expansion/) - Incendium is a datapack made to completely revamp the Nether, beyond what has already been done by the Nether Update. 
+
 **[Nature's Compass](https://www.curseforge.com/minecraft/mc-mods/natures-compass) -** Locate any Biomes
 
 **[Repurposed Structures](https://www.curseforge.com/minecraft/mc-mods/repurposed-structures) -** Adds tons of Variety Vanilla Dungeons/Structures in all the Dimensions!

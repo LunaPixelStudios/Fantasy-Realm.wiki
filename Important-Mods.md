@@ -4,7 +4,7 @@
 
 **[BetterEnd](https://www.curseforge.com/minecraft/mc-mods/betterend-forge-port) -** Adds Most of the new End Generation
 
-**[Blue Skies](https://www.curseforge.com/minecraft/mc-mods/blue-skies) -** Adds New Dimensions (Everbright & Everdawn)
+**[Blue Skies](https://www.curseforge.com/minecraft/mc-mods/blue-skies) -** Adds New Dimensions [Everbright & Everdawn]
 
 **[Caves & Cliffs Backport](https://www.curseforge.com/minecraft/mc-mods/caves-and-cliffs-backport) -** Adds the 1.17 Update to 1.16.5
 

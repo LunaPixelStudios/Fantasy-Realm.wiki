@@ -1,21 +1,30 @@
-### **Welcome to the Stay True's Wiki! [Updated for v12]**
+## **Welcome to the Stay True Wiki!**
+### General
 
-**How To Play:** [Installation Guide](https://github.com/SharkieTV/BetterMinecraft/wiki/Installation-Guide:-Getting-started-with-Better-Minecraft)
+[How to Play](https://www.youtube.com/watch?v=P3hd9MKWvXw)
 
-**How to Host a Server:** [Hosting a Server](https://github.com/SharkieTV/BetterMinecraft/wiki/Hosting-a-Better-Minecraft-Server)
+[Hosting a Server](https://www.bisecthosting.com/LunaPixel)
 
-**Frequently Asked Questions:** [Join The Discord](https://discord.com/invite/9S5tfrY4Fr)
+[Install a Server](https://youtu.be/YQQJgLmQ8d8)
+
+[Pre Generate your World](https://www.youtube.com/watch?v=UkkIpZSUnr4)
+
+[Frequently Asked Questions](https://discord.com/invite/9S5tfrY4Fr)
+
+[Mods List](https://www.curseforge.com/minecraft/modpacks/stay-true/relations/dependencies)
+
+[Discord](https://discord.gg/8ZmhaPPbjE)
+
+[Patreon](https://www.patreon.com/SharkieTV)
 
 ### **Recommended**
 
 **World Type:** Default
 
-**Allocated RAM:** 4GB
+**Allocated RAM:** 5GB
 
-**Shader:** [Complementary Shaders](https://www.curseforge.com/minecraft/customization/complementary-shaders) at Low Profile Setting with Compatibility Mode ON
+**Shader:** [Complementary Shaders](https://www.curseforge.com/minecraft/customization/complementary-shaders) with Compatibility Mode ON
 
-### **Pages**
+**Java:** [8](https://adoptopenjdk.net/?variant=openjdk8&jvmVariant=hotspot) or [11](https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot)
 
-[Important Mods](https://github.com/LunaPixelStudios/Stay-True/wiki/Important-Mods)
-
-[Mods List](https://github.com/LunaPixelStudios/Stay-True/wiki/Mods-List)
+**Server Host:** [Bisect Hosting](https://www.bisecthosting.com/LunaPixel)

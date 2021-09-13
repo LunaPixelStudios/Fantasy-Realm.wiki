@@ -19,7 +19,7 @@
 
 ### **Recommended**
 
-**World Type:** Default
+**World Type:** Caves and Cliffs
 
 **Allocated RAM:** 5GB
 

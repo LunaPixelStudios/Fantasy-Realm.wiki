@@ -1,4 +1,3 @@
-## **Welcome to the Better Minecraft Wiki!**
 ### General
 
 [How to Play](https://www.youtube.com/watch?v=P3hd9MKWvXw)

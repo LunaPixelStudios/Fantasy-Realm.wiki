@@ -32,3 +32,7 @@
 **Java:** [8](https://adoptopenjdk.net/?variant=openjdk8&jvmVariant=hotspot) or [11](https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot)
 
 **Server Host:** [Bisect Hosting](https://www.bisecthosting.com/LunaPixel)
+
+### **Optifine**
+
+If you want to use **OptiFine** remove the _**Magnesium**_ & _**Dynamic Lights Reforged**_ Mod!

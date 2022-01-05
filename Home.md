@@ -1,4 +1,4 @@
-## **Welcome to the Stay True Wiki!**
+## **Welcome to the Better Minecraft Wiki!**
 ### General
 
 [How to Play](https://www.youtube.com/watch?v=P3hd9MKWvXw)
@@ -15,15 +15,19 @@
 
 [Discord](https://discord.gg/8ZmhaPPbjE)
 
+### **Support Me**
+
+[Paypal](https://www.paypal.com/donate/?hosted_button_id=3RNWQHFB7RE9J)
+
 [Patreon](https://www.patreon.com/SharkieTV)
 
 ### **Recommended**
 
-**World Type:** Caves and Cliffs
+**World Type:** Default
 
-**Allocated RAM:** 5GB
+**Allocated Client RAM:** 6GB
 
-**Shader:** [Complementary Shaders](https://www.curseforge.com/minecraft/customization/complementary-shaders) with Compatibility Mode ON
+**Allocated Server RAM:** 5GB Recommended for 1 - 5 Players, 1GB for every player after that
 
 **Java:** [8](https://adoptopenjdk.net/?variant=openjdk8&jvmVariant=hotspot) or [11](https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot)
 

@@ -35,4 +35,4 @@
 
 ### **Optifine**
 
-If you want to use **OptiFine** remove the _**Magnesium**_ & _**Dynamic Lights Reforged**_ Mod!
+If you want to use _**OptiFine**_ remove the _**Magnesium**_ & _**Dynamic Lights Reforged**_ Mod!
